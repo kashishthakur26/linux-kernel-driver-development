@@ -10,3 +10,5 @@ modules.order
 .vscode/
 build/
 linux/
+crosstool-ng/
+rzg_trusted-firmware-a/

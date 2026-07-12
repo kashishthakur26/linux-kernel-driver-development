@@ -49,18 +49,7 @@ The goal is to build a strong foundation in Linux kernel internals while develop
 linux-kernel-driver-development/
 │
 ├── docs/                 # Documentation and notes
-├── drivers/
-│   ├── hello_driver/
-│   ├── char_driver/
-│   ├── gpio_driver/
-│   ├── i2c_driver/
-│   ├── spi_driver/
-│   ├── platform_driver/
-│   └── misc_examples/
-│
-├── scripts/              # Helper build scripts
-├── images/               # Diagrams and screenshots
-├── notes/                # Learning notes
+├── char-driver-example/
 └── README.md
 ```
 
@@ -73,7 +62,6 @@ linux-kernel-driver-development/
 * Make
 * Git & GitHub
 * Visual Studio Code
-* QEMU (optional)
 * Raspberry Pi / BeagleBone / Renesas RZ Series Boards (where applicable)
 
 ---
